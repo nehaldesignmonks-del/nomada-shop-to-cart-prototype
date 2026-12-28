@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Nomada Shop to Cart Prototype</title>
+<meta name="claude:search" content="Clickable prototype of the Nomada homeware store, from the shop page to the cart. Browse and filter the range, quick add from a card, open full product pages for a playmat, lamp, rug and storage box, build discounted sets and review everything in a working cart. Warm cream and brown storefront look, for desktop and phone.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="fonts/apercu-mono-medium.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<div class="strip strip-m">Free delivery over $100 · Pay in 4 with Grab PayLater<br>Free 3D planter on orders over $400</div>
+<header class="nav">
+  <nav class="nav-links" aria-label="Shop">
+    <a href="#shop">all</a><a href="#shop-playmats">playmats</a><a href="#shop-kids">kids</a><a href="#shop-pets">pets</a><a href="#shop-living">living</a><a href="#shop-storage">storage</a><a data-soon>mini couch (soon)</a>
+  </nav>
+  <button class="nav-menu" aria-expanded="false" aria-controls="menu">menu</button>
+  <a class="nav-logo" href="#shop" aria-label="nomada"><span class="logo"></span></a>
+  <div class="nav-side">
+    <span class="weather"><i></i>Maldives, 21°24.93</span>
+    <a data-soon class="d">reviews</a><a data-soon class="d">account</a><button class="cart" data-cart aria-haspopup="dialog">cart (<b id="count">0</b>)</button>
+  </div>
+</header>
+<nav id="menu" class="menu" aria-label="Menu" hidden>
+  <a href="#shop">all</a><a href="#shop-playmats">playmats</a><a href="#shop-kids">kids</a><a href="#shop-pets">pets</a><a href="#shop-living">living</a><a href="#shop-storage">storage</a><a data-soon>mini couch (soon)</a>
+</nav>
+<div class="strip strip-d" id="strip"></div>
+
+<main id="main" tabindex="-1"></main>
+
+<footer class="foot">
+  <div class="foot-top">
+    <div>
+      <p class="eyebrow on-dark">Fancy 10% off?</p>
+      <h2>10% off your first order</h2>
+      <p class="foot-lead">Plus first dibs on new drops (the Mini Couch is coming). No spam, we’re too busy for that.</p>
+    </div>
+    <form id="news">
+      <label class="sr" for="email">Your email</label>
+      <input id="email" type="email" placeholder="Your email" autocomplete="off">
+      <button class="btn light label" type="submit">Get my code</button>
+    </form>
+  </div>
+  <div class="foot-cols">
+    <div><h3>customer care</h3><a data-soon>faq</a><a data-soon>orders and shipping</a><a data-soon>returns and refunds</a><a data-soon>contact</a></div>
+    <div><h3>learn more</h3><a data-soon>about us</a><a data-soon>partner with us</a><a data-soon>blog</a><a data-soon>free interior design styling</a></div>
+    <div><h3>follow</h3><a href="https://www.instagram.com/nomadahomesg" target="_blank" rel="noopener">instagram</a><a data-soon>tiktok</a><a href="https://wa.me/6588407500" target="_blank" rel="noopener">whatsapp</a><a data-soon>youtube</a><a data-soon>facebook</a></div>
+    <div><h3>say hello</h3><span>info@nomada.sg</span><span>designed in singapore</span></div>
+  </div>
+  <div class="ticker" aria-hidden="true"><p id="ticker"></p></div>
+  <div class="legal"><span>© 2026 nomada</span><span>privacy policy · terms of service</span></div>
+  <div class="wordmark" aria-hidden="true"><span class="logo"></span></div>
+</footer>
+
+<div class="sticky" id="sticky" inert></div>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="dtitle" hidden></aside>
+<div class="toast" id="toast" role="status"></div>
+<script src="icons.js"></script>
+<script src="data.js"></script>
+<script src="reviews.js"></script>
+<script src="shop.js"></script>
+<script src="list.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
